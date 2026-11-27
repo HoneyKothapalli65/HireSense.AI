@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.db
+*.db-shm
+*.db-wal
+uploads/
+database/
+backend/repairCandidates.js
+backend/testGemini.js

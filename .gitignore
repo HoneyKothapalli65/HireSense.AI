@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.env
+*.db
+*.db-shm
+*.db-wal
+uploads/
+database/
+dist/
+.DS_Store
+
+backend/repairCandidates.js
+backend/testGemini.js

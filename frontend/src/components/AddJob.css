@@ -1,0 +1,171 @@
+
+.addjob-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 24, 48, 0.55);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.addjob-modal {
+  width: 100%;
+  max-width: 760px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.2);
+}
+
+.addjob-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.addjob-header span {
+  color: #7059d9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.addjob-header h2 {
+  color: #20243a;
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.addjob-header p {
+  color: #85899b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.addjob-header > button {
+  border: none;
+  background: #f2f2f8;
+  color: #555a70;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.addjob-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.addjob-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.addjob-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.addjob-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #34384e;
+}
+
+.addjob-field input,
+.addjob-field select,
+.addjob-field textarea {
+  width: 100%;
+  border: 1px solid #e3e5ee;
+  border-radius: 9px;
+  padding: 12px 13px;
+  color: #292d43;
+  background: #ffffff;
+  outline: none;
+  font-size: 13px;
+  transition: border-color 0.2s;
+}
+
+.addjob-field input:focus,
+.addjob-field select:focus,
+.addjob-field textarea:focus {
+  border-color: #8068e8;
+}
+
+.addjob-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.addjob-field input::placeholder,
+.addjob-field textarea::placeholder {
+  color: #a8abba;
+}
+
+.addjob-error {
+  color: #d43c52;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.addjob-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #eff0f5;
+}
+
+.addjob-actions button {
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.addjob-cancel {
+  border: 1px solid #e2e3ec;
+  background: #ffffff;
+  color: #64687a;
+}
+
+.addjob-submit {
+  border: none;
+  background: #7059d9;
+  color: #ffffff;
+}
+
+.addjob-submit:hover {
+  background: #5e47c6;
+}
+
+.addjob-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .addjob-modal {
+    padding: 22px;
+  }
+
+  .addjob-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .addjob-field.full-width {
+    grid-column: auto;
+  }
+}

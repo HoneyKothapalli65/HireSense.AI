@@ -1,0 +1,184 @@
+
+.resume-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 24, 45, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.resume-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.resume-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.resume-eyebrow {
+  color: #7965df;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.resume-modal-header h2 {
+  color: #25243a;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.resume-modal-header p:last-child {
+  color: #85849a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.resume-close {
+  background: #f3f1fb;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  font-size: 24px;
+  color: #5c547d;
+  cursor: pointer;
+}
+
+.resume-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resume-modal label {
+  color: #34324a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.resume-modal select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e3e2ec;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #34324a;
+  margin-bottom: 10px;
+}
+
+.resume-modal select:focus {
+  border-color: #7965df;
+}
+
+.resume-drop-area {
+  border: 2px dashed #d8d1f7;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.resume-upload-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.resume-drop-area h3 {
+  font-size: 15px;
+  color: #34324a;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.resume-drop-area p {
+  color: #9290a4;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.resume-drop-area input {
+  max-width: 100%;
+  font-size: 12px;
+}
+
+.resume-error,
+.resume-success {
+  font-size: 13px;
+  padding: 11px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.resume-error {
+  color: #c43f50;
+  background: #fff0f1;
+}
+
+.resume-success {
+  color: #24845c;
+  background: #eaf8f0;
+}
+
+.resume-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.resume-cancel-button,
+.resume-submit-button {
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resume-cancel-button {
+  background: #f3f2f8;
+  color: #5f5d70;
+  border: none;
+}
+
+.resume-submit-button {
+  background: #7965df;
+  color: #ffffff;
+  border: none;
+}
+
+.resume-submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+  .resume-modal {
+    padding: 20px;
+  }
+
+  .resume-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .resume-cancel-button,
+  .resume-submit-button {
+    width: 100%;
+  }
+}
